@@ -1,11 +1,17 @@
 {
-  "generated": "2026-11-27T14:44:18Z",
+  "generated": "2026-11-28T05:16:17Z",
   "stories": [
     {
       "song_id": "anuv_jain_arz_kiya_hai",
       "title": "Arz Kiya Hai",
       "artist": "Anuv Jain",
       "scenes": 7
+    },
+    {
+      "song_id": "arijit_singh_kesariya",
+      "title": "Kesariya",
+      "artist": "Arijit Singh",
+      "scenes": 3
     },
     {
       "song_id": "kin_kin",
