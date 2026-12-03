@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T05:16:17Z",
+  "generated": "2026-12-03T06:25:55Z",
   "stories": [
     {
       "song_id": "anuv_jain_arz_kiya_hai",
@@ -11,12 +11,18 @@
       "song_id": "arijit_singh_kesariya",
       "title": "Kesariya",
       "artist": "Arijit Singh",
-      "scenes": 3
+      "scenes": 2
     },
     {
       "song_id": "kin_kin",
       "title": "kin",
       "artist": "kin",
+      "scenes": 6
+    },
+    {
+      "song_id": "sia_snowman",
+      "title": "Snowman",
+      "artist": "Sia",
       "scenes": 6
     }
   ]
